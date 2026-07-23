@@ -7,6 +7,7 @@ defineProps<{
 <template>
   <div class="greetings">
     <h1 class="green">{{ msg }}</h1>
+    <p class="text-red-600 custom">Tailwind paragraph</p>
     <h3>
       You’ve successfully created a project with
       <a href="https://vite.dev/" target="_blank" rel="noopener">Vite</a> +
@@ -16,6 +17,12 @@ defineProps<{
 </template>
 
 <style scoped>
+@reference "tailwindcss";
+
+p.custom {
+  @apply italic underline
+}
+
 h1 {
   font-weight: 500;
   font-size: 2.6rem;
